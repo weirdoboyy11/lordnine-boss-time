@@ -66,7 +66,7 @@ while True:
         interval = timedelta(minutes=row["Interval"])
         next_time = last_time + interval
 
-        while next_time <= now:
+        if next_time <= now:
             next_time += interval
 
         countdown = next_time - now
